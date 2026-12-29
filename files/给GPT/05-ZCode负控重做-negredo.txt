@@ -1,0 +1,37 @@
+ZCode independent redo · P2-4 负控 8 项 · 2026-12-29
+file: agent/task_runner.py
+sha256 before: f44771eb3f300e8c6fa828c1731b3b7d3d4552066d5947bb425483f9df01354a
+
+[NC-1] target=tests.test_task_runner_engine_mode.TestModeAndInjection.test_engine_mode_calls_injected_engine_once
+  patched_sha=b72b319bc4af735c  patched_rc=1 (RED) tail=FAILED (failures=1)
+  restored_sha=f44771eb3f300e8c restored_ok=True restored_rc=0 (GREEN)
+
+[NC-2] target=tests.test_task_runner_engine_mode.TestModeAndInjection.test_invalid_mode_fail_closed
+  patched_sha=e6b584fa107b158a  patched_rc=1 (RED) tail=FAILED (failures=1)
+  restored_sha=f44771eb3f300e8c restored_ok=True restored_rc=0 (GREEN)
+
+[NC-3] target=tests.test_task_runner_engine_mode.TestT31AndT32.test_engine_result_partial_not_eligible_t31
+  patched_sha=fb826e29d991e024  patched_rc=1 (RED) tail=FAILED (failures=2)
+  restored_sha=f44771eb3f300e8c restored_ok=True restored_rc=0 (GREEN)
+
+[NC-4] target=tests.test_task_runner_engine_mode.TestDeferredFields.test_eligibility_deferred_audit_checkpoint_fields
+  patched_sha=4f98618521e21b94  patched_rc=1 (RED) tail=FAILED (failures=1)
+  restored_sha=f44771eb3f300e8c restored_ok=True restored_rc=0 (GREEN)
+
+[NC-5] target=tests.test_task_runner_engine_mode.TestT31AndT32.test_internal_t32_no_retry
+  patched_sha=0d78e421076e7808  patched_rc=1 (RED) tail=FAILED (failures=1)
+  restored_sha=f44771eb3f300e8c restored_ok=True restored_rc=0 (GREEN)
+
+[NC-6] target=tests.test_task_runner_engine_mode.TestT31AndT32.test_port_unavailable_t11_attempts3_t32
+  patched_sha=eca257f1416e5215  patched_rc=1 (RED) tail=FAILED (failures=1)
+  restored_sha=f44771eb3f300e8c restored_ok=True restored_rc=0 (GREEN)
+
+[NC-7] target=tests.test_task_runner_engine_mode.TestT31AndT32.test_non_analysis_error_exception_t32
+  patched_sha=020f905670195d38  patched_rc=1 (RED) tail=FAILED (errors=1)
+  restored_sha=f44771eb3f300e8c restored_ok=True restored_rc=0 (GREEN)
+
+[NC-8] target=tests.test_task_runner_engine_mode.TestT31AndT32.test_port_unavailable_budget_block_no_retry
+  patched_sha=3f054b6d524a887e  patched_rc=1 (RED) tail=FAILED (failures=1)
+  restored_sha=f44771eb3f300e8c restored_ok=True restored_rc=0 (GREEN)
+
+ALL_OK=True
